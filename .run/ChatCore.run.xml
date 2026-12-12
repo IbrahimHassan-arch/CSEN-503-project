@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="ChatCore" type="Application" factoryName="Application">
+    <envs>
+      <env name="SPRING_PROFILES_ACTIVE" value="postgres" />
+      <env name="POSTGRES_PORT" value="5433" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="com.example.chatcore.ChatCoreApplication" />
+    <module name="chat-core-service" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
